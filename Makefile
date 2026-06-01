@@ -13,4 +13,4 @@ run:
 	@echo "Define the default reproducibility entrypoint here."
 
 clean:
-	rm -rf .pytest_cache .ruff_cache .mypy_cache __pycache__ .ipynb_checkpoints
+	python -c "import pathlib, shutil; targets = ['.pytest_cache', '.ruff_cache', '.mypy_cache', '__pycache__', '.ipynb_checkpoints']; [shutil.rmtree(p, ignore_errors=True) for p in targets]; [shutil.rmtree(p, ignore_errors=True) for p in pathlib.Path('.').rglob('__pycache__')]"

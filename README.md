@@ -8,7 +8,7 @@
 
 ## TL;DR
 
-2–4 sentences: the question, the method, the result. No fluff.
+2 to 4 sentences: the question, the method, the result. No fluff.
 
 ## Motivation
 
@@ -24,7 +24,7 @@ Why this problem? Who cares? What's the business / scientific framing?
 
 The headline chart goes here. Numbers with confidence intervals, not point estimates.
 
-![hero](docs/hero.png)
+<!-- Save the headline chart as docs/hero.png and embed it here with ![hero](docs/hero.png). The README check fails on a link to a file that doesn't exist. -->
 
 ## Repo layout
 
@@ -53,4 +53,4 @@ Be honest. Recruiters and interviewers read this section most carefully.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).

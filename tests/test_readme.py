@@ -39,7 +39,7 @@ def test_relative_links_resolve() -> None:
 def test_repo_layout_folders_exist() -> None:
     readme = read(ROOT / "README.md")
     layout = readme[readme.index("## Repo layout"):]
-    folders = re.findall(r"^\S+ ([\w.-]+)/", layout, re.MULTILINE)
+    folders = re.findall("^[\u251c\u2514]\u2500\u2500 ([\\w.-]+)/", layout, re.MULTILINE)
     assert folders, "no folders found in the README's repo layout"
     assert [f for f in folders if not (ROOT / f).is_dir()] == []
 
